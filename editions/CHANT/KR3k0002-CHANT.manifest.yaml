@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR3k0002/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3k0002/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 高士奇
+  identifiers:
+    krp: KR3k0002
+  tags:
+    kr-categories: KR3k
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0002.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3k0002_001-CHANT.yaml, hash: 'sha256:0359382736e8c3c27a7e6a912c3f0940eb8a85cc339a529657042880987c3d24'}
+  - {seq: 2, filename: KR3k0002_002-CHANT.yaml, hash: 'sha256:bf9afd985f8d827b7c5498e56fc551995ae90678dfae8953fc379b1aaa60cbcc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3k0002_001-CHANT.markers.yaml, hash: 'sha256:00de6782010f48c80968f5fc3ed33ac8d539e3a6be8daa2ff41fad9cc9afaad3'}
+  - {seq: 2, role: markers, filename: assets/KR3k0002_002-CHANT.markers.yaml, hash: 'sha256:8fd26bdc316287e3654fb421eee9039f66719df5d9ae529c8791696b5f6c2233'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3k0002_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 5751
+  label: 歲時部
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3k0002_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 5848
+  label: 花木部
+  type: section
+  level: 1
+hash: sha256:066b92f86461abcf15cecf12172ad4dcb535bfc5e12fc13a0436f98f33d8cacd
